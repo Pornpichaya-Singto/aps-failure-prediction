@@ -66,23 +66,23 @@ LightGBM had the best validation cost and the highest ROC-AUC, but Random Forest
 
 **Key takeaway:** tuning the decision threshold on validation mattered far more than any other choice. It cut the test cost by 43% to 82% across all four setups, and once the threshold was tuned, the four setups landed in a narrow range (10,300 to 12,640).
 
-![RQ3](figures/rq3_class_imbalance_cost.png)
+![RQ3](rq3_class_imbalance_cost.png)
 
 ### More figures
 
 | | |
 |---|---|
-| ![Confusion matrix](figures/confusion_matrix_test.png) | ![ROC](figures/roc_curve_test.png) |
-| ![Cost vs threshold](figures/cost_vs_threshold_val.png) | ![Feature importance](figures/feature_importance.png) |
+| ![Confusion matrix](confusion_matrix_test.png) | ![ROC](roc_curve_test.png) |
+| ![Cost vs threshold](cost_vs_threshold_val.png) | ![Feature importance](feature_importance.png) |
 
 Six features appear in the top 15 of both LightGBM and Random Forest: `aq_000`, `bj_000`, `bt_000`, `ci_000`, `ck_000`, `dn_000`.
 
 ## Repository structure
 
 ```
-├── notebooks/
+├── 
 │   └── APS_Failure_Prediction.ipynb   # full pipeline with outputs
-├── figures/                           # charts exported from the notebook
+├──                            # charts exported from the notebook
 ├── requirements.txt
 └── README.md
 ```
